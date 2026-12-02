@@ -25,6 +25,6 @@ export default {
     'report': () => 'c8 report --reporter=lcov',
     'wisdom:done': () => {
         const version = parseVersion(info.version);
-        return `git tag -f v${version} && git push origin v${version}`;
+        return `git tag -f v${version} && git push origin v${version} -f`;
     },
 };
