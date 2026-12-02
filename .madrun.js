@@ -1,11 +1,15 @@
 import {run} from 'madrun';
-import info from './package.json' with {type: 'json'}
+import info from './package.json' with {
+    type: 'json',
+};
 
 const env = {
     SUPERC8_RESPONSIVE: 1,
 };
 
-const parseVersion = (a) => a.split('.').at(0);
+const parseVersion = (a) => a
+    .split('.')
+    .at(0);
 
 export default {
     'test': () => `tape 'lib/**/*.spec.js' 'test/*.js'`,
