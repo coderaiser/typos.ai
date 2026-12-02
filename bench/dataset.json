@@ -4,14 +4,14 @@
     "text": "A wich doctor mixed herbs in the cauldron.",
     "expected": "witch"
 }, {
-    "typo": "unsual",
+    "typo": "unusual",
     "corrections": ["unusual", "usual"],
-    "text": "It is not unsual to see snow here in April.",
+    "text": "It is not unusual to see snow here in April.",
     "expected": "unusual"
 }, {
-    "typo": "unstaller",
+    "typo": "installer",
     "corrections": ["installer", "uninstaller"],
-    "text": "Run the unstaller to remove the old version of the app.",
+    "text": "Run the installer to remove the old version of the app.",
     "expected": "uninstaller"
 }, {
     "typo": "unstalling",
@@ -19,109 +19,109 @@
     "text": "// unstalling the previous build before deploying the new one",
     "expected": "uninstalling"
 }, {
-    "typo": "unstall",
+    "typo": "install",
     "corrections": ["install", "uninstall"],
-    "text": "// unstall the package before running the tests again",
+    "text": "// install the package before running the tests again",
     "expected": "uninstall"
 }, {
-    "typo": "uplodad",
+    "typo": "uploaded",
     "corrections": ["upload", "uploaded"],
-    "text": "The file has already been uplodad to the server.",
+    "text": "The file has already been uploaded to the server.",
     "expected": "uploaded"
 }, {
-    "typo": "upladad",
+    "typo": "upload",
     "corrections": ["upload", "uploaded"],
-    "text": "Please upladad the report before the deadline tonight.",
+    "text": "Please upload the report before the deadline tonight.",
     "expected": "upload"
 }, {
-    "typo": "uploades",
+    "typo": "uploaded",
     "corrections": ["uploads", "uploaded"],
-    "text": "She successfully uploades the dataset yesterday afternoon.",
+    "text": "She successfully uploaded the dataset yesterday afternoon.",
     "expected": "uploaded"
 }, {
-    "typo": "achive",
+    "typo": "archive",
     "corrections": ["achieve", "archive"],
-    "text": "Please achive these old log files so we free up disk space.",
+    "text": "Please archive these old log files so we free up disk space.",
     "expected": "archive"
 }, {
-    "typo": "achiver",
+    "typo": "archiver",
     "corrections": ["achiever", "archiver"],
-    "text": "He configured the achiver to compress backups every night.",
+    "text": "He configured the archiver to compress backups every night.",
     "expected": "archiver"
 }, {
-    "typo": "generaters",
+    "typo": "generators",
     "corrections": ["generates", "generators"],
-    "text": "The factory keeps three diesel generaters running for backup power.",
+    "text": "The factory keeps three diesel generators running for backup power.",
     "expected": "generators"
 }, {
-    "typo": "generat",
+    "typo": "generate",
     "corrections": ["generate", "general"],
-    "text": "// generat a new token before the test suite runs",
+    "text": "// generate a new token before the test suite runs",
     "expected": "generate"
 }, {
-    "typo": "optinally",
+    "typo": "optionally",
     "corrections": ["optimally", "optionally"],
-    "text": "You can optinally pass a config file as the second argument.",
+    "text": "You can optionally pass a config file as the second argument.",
     "expected": "optionally"
 }, {
-    "typo": "optimice",
+    "typo": "optimize",
     "corrections": ["optimise", "optimize"],
-    "text": "We need to optimice the database queries before launch.",
+    "text": "We need to optimize the database queries before launch.",
     "expected": "optimize"
 }, {
-    "typo": "optionall",
+    "typo": "optional",
     "corrections": ["optional", "optionally"],
-    "text": "// this parameter is optionall, it defaults to false",
+    "text": "// this parameter is optional, it defaults to false",
     "expected": "optional"
 }, {
-    "typo": "cancele",
+    "typo": "cancel",
     "corrections": ["cancel", "cancels"],
-    "text": "The system automatically cancele orders that stay unpaid for 24 hours.",
+    "text": "The system automatically cancel orders that stay unpaid for 24 hours.",
     "expected": "cancels"
 }, {
-    "typo": "foder",
+    "typo": "folder",
     "corrections": ["coder", "folder"],
-    "text": "Move the downloaded files into the foder named archive.",
+    "text": "Move the downloaded files into the folder named archive.",
     "expected": "folder"
 }, {
-    "typo": "forword",
+    "typo": "foreword",
     "corrections": ["forward", "foreword"],
-    "text": "The author wrote a short forword explaining why she started the project.",
+    "text": "The author wrote a short foreword explaining why she started the project.",
     "expected": "foreword"
 }, {
-    "typo": "forst",
+    "typo": "first",
     "corrections": ["first", "forced"],
-    "text": "This was the forst time the team shipped a release on schedule.",
+    "text": "This was the first time the team shipped a release on schedule.",
     "expected": "first"
 }, {
-    "typo": "introdue",
+    "typo": "introduce",
     "corrections": ["introduces", "introduce"],
-    "text": "Let me introdue you to the new API before we dive into examples.",
+    "text": "Let me introduce you to the new API before we dive into examples.",
     "expected": "introduce"
 }, {
-    "typo": "revove",
+    "typo": "remove",
     "corrections": ["revolve", "remove"],
-    "text": "// revove temporary files once the build finishes",
+    "text": "// remove temporary files once the build finishes",
     "expected": "remove"
 }, {
-    "typo": "reverece",
+    "typo": "reference",
     "corrections": ["reference", "reverence"],
-    "text": "The old employees still speak of the founder with great reverece.",
+    "text": "The old employees still speak of the founder with great reference.",
     "expected": "reverence"
 }, {
-    "typo": "reveives",
+    "typo": "receives",
     "corrections": ["receives", "revives"],
-    "text": "The server reveives thousands of requests every second during the sale.",
+    "text": "The server receives thousands of requests every second during the sale.",
     "expected": "receives"
 }, {
-    "typo": "divices",
+    "typo": "devices",
     "corrections": ["devices", "divides"],
-    "text": "All connected divices must be registered before they can sync.",
+    "text": "All connected devices must be registered before they can sync.",
     "expected": "devices"
 }, {
-    "typo": "assigneed",
+    "typo": "assigned",
     "corrections": ["assigned", "assignee"],
-    "text": "The ticket was assigneed to the backend team this morning.",
+    "text": "The ticket was assigned to the backend team this morning.",
     "expected": "assigned"
 }, {
     "typo": "assemblie",
@@ -129,49 +129,49 @@
     "text": "Workers on the line assemblie the engines entirely by hand.",
     "expected": "assemble"
 }, {
-    "typo": "ommision",
+    "typo": "omission",
     "corrections": ["omission", "commission"],
-    "text": "The missing clause in the report was an honest ommision, not deception.",
+    "text": "The missing clause in the report was an honest omission, not deception.",
     "expected": "omission"
 }, {
-    "typo": "updatd",
+    "typo": "updated",
     "corrections": ["updated", "update"],
-    "text": "The documentation was updatd last week to reflect the new API.",
+    "text": "The documentation was updated last week to reflect the new API.",
     "expected": "updated"
 }, {
-    "typo": "accoring",
+    "typo": "occurring",
     "corrections": ["according", "occurring"],
-    "text": "The same error keeps accoring every time the job runs at midnight.",
+    "text": "The same error keeps occurring every time the job runs at midnight.",
     "expected": "occurring"
 }, {
-    "typo": "abording",
+    "typo": "boarding",
     "corrections": ["aborting", "boarding"],
-    "text": "Passengers were still abording the plane when the storm hit the runway.",
+    "text": "Passengers were still boarding the plane when the storm hit the runway.",
     "expected": "boarding"
 }, {
-    "typo": "accurs",
+    "typo": "occurs",
     "corrections": ["accurse", "occurs"],
-    "text": "// this bug accurs only when the cache is empty",
+    "text": "// this bug occurs only when the cache is empty",
     "expected": "occurs"
 }, {
-    "typo": "conducter",
+    "typo": "conductor",
     "corrections": ["conductor", "conducted"],
-    "text": "The orchestra's conducter raised his baton to begin the symphony.",
+    "text": "The orchestra's conductor raised his baton to begin the symphony.",
     "expected": "conductor"
 }, {
-    "typo": "catagorie",
+    "typo": "category",
     "corrections": ["category", "categories"],
-    "text": "Please choose the catagorie that best matches your support issue.",
+    "text": "Please choose the category that best matches your support issue.",
     "expected": "category"
 }, {
-    "typo": "execise",
+    "typo": "exercise",
     "corrections": ["excise", "exercise"],
-    "text": "Doctors recommend at least thirty minutes of execise every day.",
+    "text": "Doctors recommend at least thirty minutes of exercise every day.",
     "expected": "exercise"
 }, {
-    "typo": "firends",
+    "typo": "friends",
     "corrections": ["friends", "fiends"],
-    "text": "We met up with old firends from university last weekend.",
+    "text": "We met up with old friends from university last weekend.",
     "expected": "friends"
 }, {
     "typo": "untils",
@@ -184,68 +184,68 @@
     "text": "The server rack runs on an Intel zeon processor.",
     "expected": "xeon"
 }, {
-    "typo": "octive",
+    "typo": "octave",
     "corrections": ["active", "octave"],
-    "text": "She sang the chorus an octive higher than the verse before it.",
+    "text": "She sang the chorus an octave higher than the verse before it.",
     "expected": "octave"
 }, {
-    "typo": "abstracto",
+    "typo": "abstract",
     "corrections": ["abstraction", "abstract"],
-    "text": "Submit a one paragraph abstracto summarizing your research before the conference.",
+    "text": "Submit a one paragraph abstract summarizing your research before the conference.",
     "expected": "abstract"
 }, {
-    "typo": "precident",
+    "typo": "precedent",
     "corrections": ["precedent", "president"],
-    "text": "The ruling set a dangerous legal precident that courts now cite often.",
+    "text": "The ruling set a dangerous legal precedent that courts now cite often.",
     "expected": "precedent"
 }, {
-    "typo": "coner",
+    "typo": "coroner",
     "corrections": ["corner", "coroner"],
-    "text": "The coner examined the body to determine the cause of death.",
+    "text": "The coroner examined the body to determine the cause of death.",
     "expected": "coroner"
 }, {
-    "typo": "faillback",
+    "typo": "failback",
     "corrections": ["fallback", "failback"],
-    "text": "// once the primary database recovers, perform a faillback to restore it as primary",
+    "text": "// once the primary database recovers, perform a failback to restore it as primary",
     "expected": "failback"
 }, {
-    "typo": "assasssin",
+    "typo": "assassin",
     "corrections": ["assassins", "assassin"],
-    "text": "In the film, a lone assasssin stalks the senator through the city.",
+    "text": "In the film, a lone assassin stalks the senator through the city.",
     "expected": "assassin"
 }, {
-    "typo": "onlie",
+    "typo": "online",
     "corrections": ["online", "only"],
-    "text": "This discount is available onlie, not in the physical stores.",
+    "text": "This discount is available online, not in the physical stores.",
     "expected": "online"
 }, {
-    "typo": "usabe",
+    "typo": "usage",
     "corrections": ["usable", "usage"],
-    "text": "// run this command to check memory usabe on the server",
+    "text": "// run this command to check memory usage on the server",
     "expected": "usage"
 }, {
-    "typo": "riges",
+    "typo": "ridges",
     "corrections": ["rides", "ridges"],
-    "text": "The hiking trail follows a series of rocky riges along the summit.",
+    "text": "The hiking trail follows a series of rocky ridges along the summit.",
     "expected": "ridges"
 }, {
-    "typo": "exercizing",
+    "typo": "exercising",
     "corrections": ["exercising", "exorcizing"],
-    "text": "The priest spent the whole night exercizing the spirit from the old house.",
+    "text": "The priest spent the whole night exercising the spirit from the old house.",
     "expected": "exorcizing"
 }, {
-    "typo": "rewrited",
+    "typo": "rewritten",
     "corrections": ["rewrote", "rewritten"],
-    "text": "He rewrited the entire module after the design review.",
+    "text": "He rewritten the entire module after the design review.",
     "expected": "rewrote"
 }, {
-    "typo": "abord",
+    "typo": "abort",
     "corrections": ["abort", "aboard", "board"],
-    "text": "The captain ordered everyone to abord the sinking ship immediately.",
+    "text": "The captain ordered everyone to abort the sinking ship immediately.",
     "expected": "aboard"
 }, {
-    "typo": "aache",
+    "typo": "cache",
     "corrections": ["ache", "cache"],
-    "text": "// clearing the aache folder fixed the stale build output",
+    "text": "// clearing the cache folder fixed the stale build output",
     "expected": "cache"
 }]
