@@ -9,6 +9,8 @@ const parseVersion = (a) => a.split('.').at(0);
 
 export default {
     'test': () => `tape 'lib/**/*.spec.js' 'test/*.js'`,
+    'bench': () => 'node bench/run.js',
+    'bench:json': () => 'node bench/run.js --json',
     'watch:test': async () => `nodemon -w packages -w test -x "${await run('test')}"`,
     'lint': () => `putout .`,
     'fresh:lint': () => run('lint', '--fresh'),

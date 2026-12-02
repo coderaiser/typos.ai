@@ -6,6 +6,8 @@
   "type": "module",
   "scripts": {
     "test": "madrun test",
+    "bench": "madrun bench",
+    "bench:json": "madrun bench:json",
     "watch:test": "madrun watch:test",
     "lint": "madrun lint",
     "fresh:lint": "madrun fresh:lint",
@@ -67,5 +69,8 @@
   },
   "publishConfig": {
     "access": "public"
-  }
+  },
+  "trustedDependencies": [
+    "node-llama-cpp"
+  ]
 }

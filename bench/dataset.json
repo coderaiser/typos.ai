@@ -1,0 +1,251 @@
+[{
+    "typo": "wich",
+    "corrections": ["which", "witch"],
+    "text": "A wich doctor mixed herbs in the cauldron.",
+    "expected": "witch"
+}, {
+    "typo": "unsual",
+    "corrections": ["unusual", "usual"],
+    "text": "It is not unsual to see snow here in April.",
+    "expected": "unusual"
+}, {
+    "typo": "unstaller",
+    "corrections": ["installer", "uninstaller"],
+    "text": "Run the unstaller to remove the old version of the app.",
+    "expected": "uninstaller"
+}, {
+    "typo": "unstalling",
+    "corrections": ["installing", "uninstalling"],
+    "text": "// unstalling the previous build before deploying the new one",
+    "expected": "uninstalling"
+}, {
+    "typo": "unstall",
+    "corrections": ["install", "uninstall"],
+    "text": "// unstall the package before running the tests again",
+    "expected": "uninstall"
+}, {
+    "typo": "uplodad",
+    "corrections": ["upload", "uploaded"],
+    "text": "The file has already been uplodad to the server.",
+    "expected": "uploaded"
+}, {
+    "typo": "upladad",
+    "corrections": ["upload", "uploaded"],
+    "text": "Please upladad the report before the deadline tonight.",
+    "expected": "upload"
+}, {
+    "typo": "uploades",
+    "corrections": ["uploads", "uploaded"],
+    "text": "She successfully uploades the dataset yesterday afternoon.",
+    "expected": "uploaded"
+}, {
+    "typo": "achive",
+    "corrections": ["achieve", "archive"],
+    "text": "Please achive these old log files so we free up disk space.",
+    "expected": "archive"
+}, {
+    "typo": "achiver",
+    "corrections": ["achiever", "archiver"],
+    "text": "He configured the achiver to compress backups every night.",
+    "expected": "archiver"
+}, {
+    "typo": "generaters",
+    "corrections": ["generates", "generators"],
+    "text": "The factory keeps three diesel generaters running for backup power.",
+    "expected": "generators"
+}, {
+    "typo": "generat",
+    "corrections": ["generate", "general"],
+    "text": "// generat a new token before the test suite runs",
+    "expected": "generate"
+}, {
+    "typo": "optinally",
+    "corrections": ["optimally", "optionally"],
+    "text": "You can optinally pass a config file as the second argument.",
+    "expected": "optionally"
+}, {
+    "typo": "optimice",
+    "corrections": ["optimise", "optimize"],
+    "text": "We need to optimice the database queries before launch.",
+    "expected": "optimize"
+}, {
+    "typo": "optionall",
+    "corrections": ["optional", "optionally"],
+    "text": "// this parameter is optionall, it defaults to false",
+    "expected": "optional"
+}, {
+    "typo": "cancele",
+    "corrections": ["cancel", "cancels"],
+    "text": "The system automatically cancele orders that stay unpaid for 24 hours.",
+    "expected": "cancels"
+}, {
+    "typo": "foder",
+    "corrections": ["coder", "folder"],
+    "text": "Move the downloaded files into the foder named archive.",
+    "expected": "folder"
+}, {
+    "typo": "forword",
+    "corrections": ["forward", "foreword"],
+    "text": "The author wrote a short forword explaining why she started the project.",
+    "expected": "foreword"
+}, {
+    "typo": "forst",
+    "corrections": ["first", "forced"],
+    "text": "This was the forst time the team shipped a release on schedule.",
+    "expected": "first"
+}, {
+    "typo": "introdue",
+    "corrections": ["introduces", "introduce"],
+    "text": "Let me introdue you to the new API before we dive into examples.",
+    "expected": "introduce"
+}, {
+    "typo": "revove",
+    "corrections": ["revolve", "remove"],
+    "text": "// revove temporary files once the build finishes",
+    "expected": "remove"
+}, {
+    "typo": "reverece",
+    "corrections": ["reference", "reverence"],
+    "text": "The old employees still speak of the founder with great reverece.",
+    "expected": "reverence"
+}, {
+    "typo": "reveives",
+    "corrections": ["receives", "revives"],
+    "text": "The server reveives thousands of requests every second during the sale.",
+    "expected": "receives"
+}, {
+    "typo": "divices",
+    "corrections": ["devices", "divides"],
+    "text": "All connected divices must be registered before they can sync.",
+    "expected": "devices"
+}, {
+    "typo": "assigneed",
+    "corrections": ["assigned", "assignee"],
+    "text": "The ticket was assigneed to the backend team this morning.",
+    "expected": "assigned"
+}, {
+    "typo": "assemblie",
+    "corrections": ["assemble", "assembly"],
+    "text": "Workers on the line assemblie the engines entirely by hand.",
+    "expected": "assemble"
+}, {
+    "typo": "ommision",
+    "corrections": ["omission", "commission"],
+    "text": "The missing clause in the report was an honest ommision, not deception.",
+    "expected": "omission"
+}, {
+    "typo": "updatd",
+    "corrections": ["updated", "update"],
+    "text": "The documentation was updatd last week to reflect the new API.",
+    "expected": "updated"
+}, {
+    "typo": "accoring",
+    "corrections": ["according", "occurring"],
+    "text": "The same error keeps accoring every time the job runs at midnight.",
+    "expected": "occurring"
+}, {
+    "typo": "abording",
+    "corrections": ["aborting", "boarding"],
+    "text": "Passengers were still abording the plane when the storm hit the runway.",
+    "expected": "boarding"
+}, {
+    "typo": "accurs",
+    "corrections": ["accurse", "occurs"],
+    "text": "// this bug accurs only when the cache is empty",
+    "expected": "occurs"
+}, {
+    "typo": "conducter",
+    "corrections": ["conductor", "conducted"],
+    "text": "The orchestra's conducter raised his baton to begin the symphony.",
+    "expected": "conductor"
+}, {
+    "typo": "catagorie",
+    "corrections": ["category", "categories"],
+    "text": "Please choose the catagorie that best matches your support issue.",
+    "expected": "category"
+}, {
+    "typo": "execise",
+    "corrections": ["excise", "exercise"],
+    "text": "Doctors recommend at least thirty minutes of execise every day.",
+    "expected": "exercise"
+}, {
+    "typo": "firends",
+    "corrections": ["friends", "fiends"],
+    "text": "We met up with old firends from university last weekend.",
+    "expected": "friends"
+}, {
+    "typo": "untils",
+    "corrections": ["until", "utils"],
+    "text": "import {retry} from '../untils/retry.js';",
+    "expected": "utils"
+}, {
+    "typo": "zeon",
+    "corrections": ["zone", "xeon"],
+    "text": "The server rack runs on an Intel zeon processor.",
+    "expected": "xeon"
+}, {
+    "typo": "octive",
+    "corrections": ["active", "octave"],
+    "text": "She sang the chorus an octive higher than the verse before it.",
+    "expected": "octave"
+}, {
+    "typo": "abstracto",
+    "corrections": ["abstraction", "abstract"],
+    "text": "Submit a one paragraph abstracto summarizing your research before the conference.",
+    "expected": "abstract"
+}, {
+    "typo": "precident",
+    "corrections": ["precedent", "president"],
+    "text": "The ruling set a dangerous legal precident that courts now cite often.",
+    "expected": "precedent"
+}, {
+    "typo": "coner",
+    "corrections": ["corner", "coroner"],
+    "text": "The coner examined the body to determine the cause of death.",
+    "expected": "coroner"
+}, {
+    "typo": "faillback",
+    "corrections": ["fallback", "failback"],
+    "text": "// once the primary database recovers, perform a faillback to restore it as primary",
+    "expected": "failback"
+}, {
+    "typo": "assasssin",
+    "corrections": ["assassins", "assassin"],
+    "text": "In the film, a lone assasssin stalks the senator through the city.",
+    "expected": "assassin"
+}, {
+    "typo": "onlie",
+    "corrections": ["online", "only"],
+    "text": "This discount is available onlie, not in the physical stores.",
+    "expected": "online"
+}, {
+    "typo": "usabe",
+    "corrections": ["usable", "usage"],
+    "text": "// run this command to check memory usabe on the server",
+    "expected": "usage"
+}, {
+    "typo": "riges",
+    "corrections": ["rides", "ridges"],
+    "text": "The hiking trail follows a series of rocky riges along the summit.",
+    "expected": "ridges"
+}, {
+    "typo": "exercizing",
+    "corrections": ["exercising", "exorcizing"],
+    "text": "The priest spent the whole night exercizing the spirit from the old house.",
+    "expected": "exorcizing"
+}, {
+    "typo": "rewrited",
+    "corrections": ["rewrote", "rewritten"],
+    "text": "He rewrited the entire module after the design review.",
+    "expected": "rewrote"
+}, {
+    "typo": "abord",
+    "corrections": ["abort", "aboard", "board"],
+    "text": "The captain ordered everyone to abord the sinking ship immediately.",
+    "expected": "aboard"
+}, {
+    "typo": "aache",
+    "corrections": ["ache", "cache"],
+    "text": "// clearing the aache folder fixed the stale build output",
+    "expected": "cache"
+}]
