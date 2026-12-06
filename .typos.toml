@@ -1,5 +1,5 @@
 [files]
-extend-exclude = ["ChangeLog", "eval/cases.json"]
+extend-exclude = ["ChangeLog", "eval/cases.json", "lib/ignore.spec.js", "bench"]
 
 [default.extend-words]
 Deply = "Deply"
