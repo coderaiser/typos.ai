@@ -62,7 +62,7 @@
     "@putout/formatter-json": "^3.0.0",
     "escover": "^6.5.2",
     "eslint": "^10.0.0",
-    "eslint-plugin-putout": "^31.0.0",
+    "eslint-plugin-putout": "^32.0.0",
     "madrun": "^13.0.2",
     "ningen": "^1.0.15",
     "nodemon": "^3.0.1",
