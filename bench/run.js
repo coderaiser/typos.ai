@@ -18,6 +18,11 @@ import {
 } from '../lib/decide.js';
 import {getCacheDir} from '../lib/cache.js';
 
+const isFiniteMargin = (margin) => Number.isFinite(margin);
+const isSkip = (row) => row.skip;
+const isDecidedCorrect = (row) => row.decided === row.expected;
+const isCorrect = (row) => row.raw === row.expected;
+const isNotSkip = (row) => !row.skip;
 const pad = (str, len) => String(str).padEnd(len);
 const round = (n) => Math.round(n * 100) / 100;
 
@@ -86,15 +91,15 @@ async function main() {
     
     await engine.dispose();
     
-    const scored = rows.filter((row) => !row.skip);
-    const rawCorrect = scored.filter((row) => row.raw === row.expected);
-    const decidedCorrect = scored.filter((row) => row.decided === row.expected);
-    const skipped = rows.filter((row) => row.skip);
+    const scored = rows.filter(isNotSkip);
+    const rawCorrect = scored.filter(isCorrect);
+    const decidedCorrect = scored.filter(isDecidedCorrect);
+    const skipped = rows.filter(isSkip);
     
     const marginOf = (predicate) => scored
         .filter(predicate)
         .map((row) => row.margin)
-        .filter((margin) => Number.isFinite(margin));
+        .filter(isFiniteMargin);
     
     const avg = (list) => list.length ? round(list.reduce((a, b) => a + b, 0) / list.length) : null;
     
