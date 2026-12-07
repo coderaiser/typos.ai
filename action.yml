@@ -17,7 +17,7 @@ runs:
       with:
         bun-version: latest
     - name: Cache model
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: ${{ runner.temp }}/typos-ai
         key: typos-ai-smollm2-135m-q4km-9e6855bc
