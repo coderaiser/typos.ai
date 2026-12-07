@@ -18,6 +18,7 @@ import {
 } from '../lib/decide.js';
 import {getCacheDir} from '../lib/cache.js';
 
+const extractMargin = (row) => row.margin;
 const isFiniteMargin = (margin) => Number.isFinite(margin);
 const isSkip = (row) => row.skip;
 const isDecidedCorrect = (row) => row.decided === row.expected;
@@ -98,7 +99,7 @@ async function main() {
     
     const marginOf = (predicate) => scored
         .filter(predicate)
-        .map((row) => row.margin)
+        .map(extractMargin)
         .filter(isFiniteMargin);
     
     const avg = (list) => list.length ? round(list.reduce((a, b) => a + b, 0) / list.length) : null;
