@@ -1,3 +1,10 @@
+2026.12.07, v2.2.1
+
+feature:
+- 51aadf0 typos.ai: cache v6
+- 77dfc01 typos.ai: eslint-plugin-putout v32.0.0
+- cb9aa03 typos.ai: ningen v1.0.15
+
 2026.12.02, v2.2.0
 
 feature:
